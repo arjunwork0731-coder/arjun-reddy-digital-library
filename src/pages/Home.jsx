@@ -60,7 +60,7 @@ export default function Home() {
                 <span className="h-1.5 w-1.5 rounded-full bg-current" />
                 {activeSubject.name} · {activeSubject.code}
               </Chip>
-              <Chip>{profile.semester || "Semester 3"}</Chip>
+              <Chip>{profile.semester || "Semester 6"}</Chip>
             </div>
 
             <p className="mt-7 font-mono text-[11px] uppercase tracking-[0.2em] text-ink-mute">

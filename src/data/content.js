@@ -5,7 +5,7 @@ export const subjects = [
     name: "Data Science",
     short: "DS",
     faculty: "Bosu Babu",
-    semester: "Semester 3",
+    semester: "Semester 6",
     tone: "indigo",
     tagline: "From raw records to decisions you can defend.",
     blurb:
@@ -22,7 +22,7 @@ export const subjects = [
     name: "Cloud Computing",
     short: "CC",
     faculty: "Bosu Babu",
-    semester: "Semester 3",
+    semester: "Semester 6",
     tone: "teal",
     tagline: "Design systems that scale, fail gracefully and stay cheap.",
     blurb:

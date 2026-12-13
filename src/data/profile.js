@@ -6,6 +6,7 @@ export const profile = {
   program: "B.Tech — Data Science",
   department: "Computer Science & Engineering (Data Science)",
   section: "Section 2",
+  semester: "Semester 6",
   activeSubject: "Cloud Computing",
   faculty: "Bosu Babu",
   university: "Mohan Babu University",
