@@ -1,4 +1,4 @@
-import { GraduationCap, Printer, ShieldCheck } from "lucide-react";
+import { Printer, ShieldCheck } from "lucide-react";
 import { profile } from "../data/profile.js";
 import { subjects } from "../data/content.js";
 import { PageHead } from "../components/ui.jsx";
@@ -30,8 +30,14 @@ export default function IdCard() {
           <div className="id-card overflow-hidden">
             <div className="flex items-center justify-between border-b border-white/10 px-6 py-4">
               <div className="flex items-center gap-2.5">
-                <span className="grid h-8 w-8 place-items-center rounded-lg bg-white/10">
-                  <GraduationCap size={15} />
+                <span className="inline-flex rounded-md bg-white px-1.5 py-1">
+                  <img
+                    src="/mbu-logo.webp"
+                    alt="Mohan Babu University"
+                    width="269"
+                    height="137"
+                    className="h-6 w-auto"
+                  />
                 </span>
                 <div>
                   <p className="font-display text-[13px] leading-tight">{profile.university}</p>

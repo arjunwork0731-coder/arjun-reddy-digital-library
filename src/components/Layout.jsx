@@ -5,7 +5,6 @@ import {
   BrainCircuit,
   Compass,
   FlaskConical,
-  GraduationCap,
   Home,
   IdCard,
   Layers,
@@ -65,15 +64,21 @@ function SidebarContent({ onNavigate }) {
 
   return (
     <div className="flex h-full flex-col">
-      <Link to="/" onClick={onNavigate} className="group flex items-center gap-3 px-5 pb-5 pt-6">
-        <span className="grid h-10 w-10 place-items-center rounded-xl bg-ink text-paper">
-          <GraduationCap size={19} strokeWidth={1.7} />
+      <Link to="/" onClick={onNavigate} className="group block px-5 pb-5 pt-6">
+        <span className="inline-flex rounded-lg bg-white px-2.5 py-1.5 ring-1 ring-line">
+          <img
+            src="/mbu-logo.webp"
+            alt="Mohan Babu University"
+            width="269"
+            height="137"
+            className="h-8 w-auto"
+          />
         </span>
-        <span className="leading-tight">
-          <span className="block font-display text-[16px] tracking-tight">Digital Library</span>
-          <span className="block font-mono text-[9.5px] uppercase tracking-[0.16em] text-ink-mute">
-            {profile.university.replace("University", "Univ.")}
-          </span>
+        <span className="mt-3 block font-display text-[16px] leading-tight tracking-tight">
+          Digital Library
+        </span>
+        <span className="block font-mono text-[9.5px] uppercase tracking-[0.16em] text-ink-mute">
+          {profile.name}
         </span>
       </Link>
 
@@ -160,8 +165,14 @@ export default function Layout({ children }) {
       {/* Mobile top bar */}
       <header className="sticky top-0 z-30 flex items-center justify-between border-b border-line bg-paper/90 px-4 py-3 backdrop-blur-md lg:hidden">
         <Link to="/" className="flex items-center gap-2.5">
-          <span className="grid h-8 w-8 place-items-center rounded-lg bg-ink text-paper">
-            <GraduationCap size={16} strokeWidth={1.8} />
+          <span className="inline-flex rounded-md bg-white px-1.5 py-1 ring-1 ring-line">
+            <img
+              src="/mbu-logo.webp"
+              alt="Mohan Babu University"
+              width="269"
+              height="137"
+              className="h-6 w-auto"
+            />
           </span>
           <span className="font-display text-[15px]">Digital Library</span>
         </Link>
@@ -198,11 +209,22 @@ export default function Layout({ children }) {
           {children}
           <footer className="mt-16 border-t border-line pt-6 pb-4">
             <div className="flex flex-wrap items-end justify-between gap-4">
-              <div>
-                <p className="font-display text-[15px]">{profile.university}</p>
-                <p className="mt-1 text-[12px] text-ink-mute">
-                  Department of {profile.department} · Digital Library Platform
-                </p>
+              <div className="flex items-center gap-3">
+                <span className="inline-flex rounded-md bg-white px-2 py-1 ring-1 ring-line">
+                  <img
+                    src="/mbu-logo.webp"
+                    alt="Mohan Babu University"
+                    width="269"
+                    height="137"
+                    className="h-7 w-auto"
+                  />
+                </span>
+                <div>
+                  <p className="font-display text-[15px]">{profile.university}</p>
+                  <p className="mt-1 text-[12px] text-ink-mute">
+                    Department of {profile.department} · Digital Library Platform
+                  </p>
+                </div>
               </div>
               <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-ink-mute">
                 Built by {profile.name} · {profile.roll}
